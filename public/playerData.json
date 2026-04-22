@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "country": "India",
+    "position": "Top Order Batsman",
+    "handedness": "Right",
+    "bowl":"None",
+    "rating": 95,
+    "price": 15000000,
+    "image": "https://i.ibb.co.com/8LMQzB88/images.webp"
+  },
+  {
+    "id": 2,
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "position": "Top Order Batsman",
+    "handedness": "Right",
+    "bowl":"None",
+    "rating": 93,
+    "price": 14000000,
+    "image": "https://i.ibb.co.com/BKKXhP5L/root.webp"
+  },
+  {
+    "id": 3,
+    "name": "Joe Root",
+    "country": "England",
+    "position": "Middle Order Batsman",
+    "handedness": "Right",
+    "bowl":"None",
+    "rating": 92,
+    "price": 13000000,
+    "image": "https://i.ibb.co.com/shLXFRt/b.png"
+  },
+  {
+    "id": 4,
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "position": "Top Order Batsman",
+    "handedness": "Right",
+    "bowl":"None",
+    "rating": 91,
+    "price": 12500000,
+    "image": "https://i.ibb.co.com/Y7sdgbpr/Kane-Williamson.png"
+  },
+  {
+    "id": 5,
+    "name": "David Warner",
+    "country": "Australia",
+    "position": "Opening Batsman",
+    "handedness": "Left",
+    "bowl":"None",
+    "rating": 90,
+    "price": 12000000,
+    "image": "https://i.ibb.co.com/67gqph4s/david-warner-11-10-2023.png"
+  },
+  {
+    "id": 6,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "position": "All-rounder",
+    "handedness": "Left",
+    "bowl":"Left-Hand-Bowl",
+    "rating": 89,
+    "price": 11000000,
+    "image": "https://i.ibb.co.com/GfQ17jyQ/sakib.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Rohit Sharma",
+    "country": "India",
+    "position": "Opening Batsman",
+    "handedness": "Right",
+    "bowl":"None",
+    "rating": 91,
+    "price": 13500000,
+    "image": "https://i.ibb.co.com/kVCt5KzW/450560-rohit-sharma-t20-wc.webp"
+  },
+  {
+    "id": 8,
+    "name": "Steve Smith",
+    "country": "Australia",
+    "position": "Top Order Batsman",
+    "handedness": "Right",
+    "bowl":"None",
+    "rating": 92,
+    "price": 13800000,
+    "image": "https://i.ibb.co.com/V09nkxhk/smith.webp"
+  },
+  {
+    "id": 9,
+    "name": "Jos Buttler",
+    "country": "England",
+    "position": "Opening Batsman",
+    "handedness": "Right",
+    "bowl":"None",
+    "rating": 90,
+    "price": 12500000,
+    "image": "https://i.ibb.co.com/wNN7ZzBW/batlar.webp"
+  },
+  {
+    "id": 10,
+    "name": "Quinton de Kock",
+    "country": "South Africa",
+    "position": "Opening Batsman",
+    "handedness": "Left",
+    "bowl":"None",
+    "rating": 89,
+    "price": 12000000,
+    "image": "https://i.ibb.co.com/6RL5RMFG/dicock.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Fakhar Zaman",
+    "country": "Pakistan",
+    "position": "Opening Batsman",
+    "handedness": "Left",
+    "bowl":"None",
+    "rating": 88,
+    "price": 11000000,
+    "image": "https://i.ibb.co.com/1t1pCfL2/fakhar-zaman-12-10-2023.png"
+  },
+  {
+    "id": 12,
+    "name": "Tamim Iqbal",
+    "country": "Bangladesh",
+    "position": "Opening Batsman",
+    "handedness": "Left",
+    "bowl":"None",
+    "rating": 87,
+    "price": 10000000,
+    "image": "https://i.ibb.co.com/kgYNpHNt/tamim.webp"
+  }
+]
